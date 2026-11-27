@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+reports/traces/
+reports/run-*.json
+l12.md
+hw11.md
