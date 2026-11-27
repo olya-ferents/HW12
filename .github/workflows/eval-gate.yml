@@ -89,4 +89,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy placeholder
-        run: echo "Deploy placeholder: release gate passed."
+        run: echo "Deploy placeholder - release gate passed."
