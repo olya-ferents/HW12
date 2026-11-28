@@ -40,6 +40,7 @@ EOF
 docker compose -f "$stand_path/docker-compose.yml" --project-directory "$stand_path" up -d --build stand
 for attempt in $(seq 1 40); do
   if curl -fsS http://localhost:8000/health >/dev/null 2>&1; then
+    docker compose -f "$stand_path/docker-compose.yml" --project-directory "$stand_path" exec -T stand python scripts/doctor.py
     exit 0
   fi
   sleep 2
